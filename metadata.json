@@ -1,0 +1,5 @@
+{
+  "name": "AutoParc - Gestion de Location de Véhicules",
+  "description": "Système complet de gestion de parc automobile pour agences de location, incluant la gestion des contrats, du parc et de la maintenance.",
+  "requestFramePermissions": []
+}
